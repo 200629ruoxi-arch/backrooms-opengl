@@ -18,6 +18,7 @@ Release/
 *.idb
 *.exp
 *.lib
+!third_party/lib/*.lib
 *.tlog
 *.log
 
