@@ -1,0 +1,31 @@
+# ===== Visual Studio 缓存与个人设置 =====
+# .vs 里是 IntelliSense 数据库和缓存，几百 MB，与本项目源码无关
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# ===== 编译中间产物 =====
+# 这些由编译器重新生成，不进仓库
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.tlog
+*.log
+
+# ===== 自检程序临时产生的位图 =====
+# --selftest 跑完会在根目录留 screenshot_*.bmp，转成 PNG 后就删
+screenshot_*.bmp
+
+# ===== 早期本地备份 =====
+# 11/29 下午改动前的旧版本，留着自己看，不公开
+backup_1129/
+Lowpoly_.fd979696/
